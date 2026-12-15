@@ -3,7 +3,21 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/62f0d965-aec1-469a-8a52-dfc422e8a8a0" width="150" alt="Logo">
 </p>
+<div align="center">
+  <a href="https://zdoc.app">Deutsch</a> | 
+  <a href="https://zdoc.app">Español</a> | 
+  <a href="https://zdoc.app">Français</a> | 
+  <a href="https://zdoc.app">日本語</a> | 
+  <a href="https://zdoc.app">한국어</a> | 
+  <a href="https://zdoc.app">Português</a> | 
+  <a href="https://zdoc.app">Русский</a> | 
+  <a href="https://zdoc.app">中文</a>
 </div>
+
+</div>
+</div>
+
+> HiSol, also known as HISOL, is an open-source financial tracking website that incorporates algorithms from more than 20 similar models and operates using a nodal system. Both names refer to the technical side of HiSol, whose primary name is Hisol.
 
 ## 📜 Introduction
 
@@ -20,6 +34,26 @@ The live version of our website is on Netlify. Right now, we don't have access t
 
 👉 <a href="https://hisol.netlify.app/">Acess Live Website Here</a>
 </div>
+
+## 🚀 Tutorial
+
+A full, comprehensive tutorial on how to utilize hisol, also known as HISOL
+
+1. Navigate to the website from any browser ( Account registration is not needed, although data might not save to the browser)
+2. Click Start your first sol or my sol dashboard and create a sol
+3. Name your sol, and state the contribution each member is giving in $ & add frequency (custom frequency in process)
+4. Start date for financial logic and reasoning
+5. Add members (Minimum 3)
+
+Additionally, we are working on implementing new systems & functions for HISOl (HiSol).
+
+> **Disclaimer:** The user account registration process has not yet been updated; therefore, certain sign-in and account-remembering features may remain limited until future updates are implemented
+
+</div>
+
+## 📝 License 
+
+This project is licensed under the MIT License.
 
 
 
