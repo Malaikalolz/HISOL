@@ -1,5 +1,5 @@
 # <p align="center">HiSol: Rooted in Haitian sols, wealth management circle</p>
- <p align="center"> A digitized version of the traditional Sol application for managing community finances in Haitian sols.</p>
+ <p align="center"> A digitized version of the traditional Sol application for managing community finances in Haitian sols. It helps members organize contributions, track shared funds, and coordinate payouts, bringing a familiar community-based savings practice into a simple digital experience.</p>
 <div align="center">
 <a href="https://hisol.netlify.app"> 
 <img src="https://img.shields.io/badge/%F0%9F%8C%90-Website-blue" alt="Website"> 
@@ -17,13 +17,7 @@
 <img src="https://img.shields.io/github/license/Malaikalolz/HISOL?color=blue" alt="License"> 
 </a>
 </div>
-
- 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/6abaaa5c-5e97-4fcc-9f41-d661a01a5cdc" width="150" alt="Logo">
-</p>
 <div align="center">
-<!-- Keep these links. Translations will automatically update with the README. -->
 <a href="https://zdoc.app">Deutsch</a> | 
   <a href="https://zdoc.app">Español</a> | 
   <a href="https://zdoc.app">Français</a> | 
@@ -34,6 +28,10 @@
   <a href="https://zdoc.app">中文</a>
 </div>
 
+ 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6abaaa5c-5e97-4fcc-9f41-d661a01a5cdc" width="250" alt="Logo">
+</p>
 
 </div>
 </div>
