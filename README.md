@@ -1,24 +1,21 @@
 # <p align="center">HiSol: Rooted in Haitian sols, wealth management circle</p>
  <p align="center"> A digitized version of the traditional Sol application for managing community finances in Haitian sols.</p>
 <div align="center">
-  <a href="https://hisol.netlify.app/">
-    <img src="https://img.shields.io/badge/🌐-Website-brightgreen" alt="Website">
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="Last Commit">
-  </a>
-  <a href="#about">
-    <img src="https://img.shields.io/badge/📖-About-purple" alt="About">
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="GitHub Stars">
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="GitHub Forks">
-  </a>
-  <a href="./LICENSE">
-    <img src="https://shields.io" alt="License">
-  </a>
+<a href="https://hisol.netlify.app"> 
+<img src="https://img.shields.io/badge/%F0%9F%8C%90-Website-blue" alt="Website"> 
+</a> 
+<a href="https://github.com/Malaikalolz/HISOL/graphs/commit-activity"> 
+<img src="https://img.shields.io/github/last-commit/Malaikalolz/HISOL?color=blue" alt="Last Commit"> 
+</a> 
+ <a href="https://github.com/stars/Malaikalolz/HISOL/"> 
+<img src="https://img.shields.io/github/stars/Malaikalolz/HISOL?color=lightblue" alt="GitHub Stars"> 
+</a> 
+<a href="https://github.com/shiyu-coder/Kronos/network/members"> 
+<img src="https://img.shields.io/github/forks/Malaikalolz/HISOL?color=yellow" alt="GitHub Forks"> 
+</a> 
+<a href="./LICENSE"> 
+<img src="https://img.shields.io/github/license/Malaikalolz/HISOL?color=blue" alt="License"> 
+</a>
 </div>
 
  
