@@ -20,7 +20,7 @@
 
  
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/62f0d965-aec1-469a-8a52-dfc422e8a8a0" width="150" alt="Logo">
+  <img src="https://github.com/user-attachments/assets/6abaaa5c-5e97-4fcc-9f41-d661a01a5cdc" width="150" alt="Logo">
 </p>
 <div align="center">
 <!-- Keep these links. Translations will automatically update with the README. -->
@@ -33,6 +33,7 @@
   <a href="https://zdoc.app">Русский</a> | 
   <a href="https://zdoc.app">中文</a>
 </div>
+
 
 </div>
 </div>
