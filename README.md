@@ -5,14 +5,14 @@
 </p>
 <div align="center">
 <!-- Keep these links. Translations will automatically update with the README. -->
-[Deutsch](https://zdoc.app/de/Malaikalolz/HISOL) | 
-[Español](https://zdoc.app/es/Malaikalolz/HISOL) | 
-[Français](https://zdoc.app/fr/Malaikalolz/HISOL) | 
-[日本語](https://zdoc.app/ja/Malaikalolz/HISOL) | 
-[한국어](https://zdoc.app/ko/Malaikalolz/HISOL) | 
-[Português](https://zdoc.app/pt/Malaikalolz/HISOL) | 
-[Русский](https://zdoc.app/ru/Malaikalolz/HISOL) | 
-[中文](https://zdoc.app/zh/Malaikalolz/HISOL)
+<a href="https://zdoc.app">Deutsch</a> | 
+  <a href="https://zdoc.app">Español</a> | 
+  <a href="https://zdoc.app">Français</a> | 
+  <a href="https://zdoc.app">日本語</a> | 
+  <a href="https://zdoc.app">한국어</a> | 
+  <a href="https://zdoc.app">Português</a> | 
+  <a href="https://zdoc.app">Русский</a> | 
+  <a href="https://zdoc.app">中文</a>
 </div>
 
 </div>
