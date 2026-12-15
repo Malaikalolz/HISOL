@@ -4,14 +4,15 @@
   <img src="https://github.com/user-attachments/assets/62f0d965-aec1-469a-8a52-dfc422e8a8a0" width="150" alt="Logo">
 </p>
 <div align="center">
-  <a href="https://zdoc.app">Deutsch</a> | 
-  <a href="https://zdoc.app">Español</a> | 
-  <a href="https://zdoc.app">Français</a> | 
-  <a href="https://zdoc.app">日本語</a> | 
-  <a href="https://zdoc.app">한국어</a> | 
-  <a href="https://zdoc.app">Português</a> | 
-  <a href="https://zdoc.app">Русский</a> | 
-  <a href="https://zdoc.app">中文</a>
+<!-- Keep these links. Translations will automatically update with the README. -->
+[Deutsch](https://zdoc.app/de/Malaikalolz/HISOL) | 
+[Español](https://zdoc.app/es/Malaikalolz/HISOL) | 
+[Français](https://zdoc.app/fr/Malaikalolz/HISOL) | 
+[日本語](https://zdoc.app/ja/Malaikalolz/HISOL) | 
+[한국어](https://zdoc.app/ko/Malaikalolz/HISOL) | 
+[Português](https://zdoc.app/pt/Malaikalolz/HISOL) | 
+[Русский](https://zdoc.app/ru/Malaikalolz/HISOL) | 
+[中文](https://zdoc.app/zh/Malaikalolz/HISOL)
 </div>
 
 </div>
