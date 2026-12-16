@@ -18,14 +18,14 @@
 </a>
 </div>
 <div align="center">
-<a href="https://zdoc.app">Deutsch</a> | 
-  <a href="https://zdoc.app">Español</a> | 
-  <a href="https://zdoc.app">Français</a> | 
-  <a href="https://zdoc.app">日本語</a> | 
-  <a href="https://zdoc.app">한국어</a> | 
-  <a href="https://zdoc.app">Português</a> | 
-  <a href="https://zdoc.app">Русский</a> | 
-  <a href="https://zdoc.app">中文</a>
+<a href="https://zdoc.app/de/Malaikalolz/HISOL">Deutsch</a> | 
+  <a href="https://zdoc.app/es/Malaikalolz/HISOL">Español</a> | 
+  <a href="https://zdoc.app/fr/Malaikalolz/HISOL">Français</a> | 
+  <a href="https://zdoc.app/ja/Malaikalolz/HISOL">日本語</a> | 
+  <a href="https://zdoc.app/ko/Malaikalolz/HISOL">한국어</a> | 
+  <a href="https://zdoc.app/pt/Malaikalolz/HISOL">Português</a> | 
+  <a href="https://zdoc.app/ru/Malaikalolz/HISOL">Русский</a> | 
+  <a href="https://zdoc.app/zh/Malaikalolz/HISOL">中文</a>
 </div>
 
  
