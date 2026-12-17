@@ -46,6 +46,13 @@ HiSol is based on sols; sols are savings circles where each member contributes m
 2. This tool provides strict reminders and financial logic within tracking sols
 
 </div>
+</div>
+
+## 🔎 Philosophy
+
+Our philosophy is rooted in the idea that, for the trust part of sol to be fully efficient, members should be able to access it easily so they don't get scammed. We want to strengthen mutual trust in savings in an era that's becoming more digitalized and mutual human trust is decaying, so HiSol ensures trust plus free financial equity
+
+</div>
 
 ## 🛜 Website
 
